@@ -1,0 +1,28 @@
+{
+  "name": "@example/provider-videos",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "forge": {
+    "activation": "./dist/activation.js"
+  },
+  "exports": {
+    ".": "./dist/provider.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@forge/forge": "workspace:*",
+    "@forge/runtime-local": "workspace:*",
+    "typescript": "5.9.3",
+    "@forge/executor": "workspace:*",
+    "@forge/seedance": "workspace:*"
+  },
+  "dependencies": {
+    "@forge/generation": "workspace:^0.1.0"
+  }
+}

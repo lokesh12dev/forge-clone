@@ -1,0 +1,13 @@
+{
+  "name": "forge-interview",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "forge": { "project": true },
+  "dependencies": {
+    "@fontsource-variable/league-spartan": "5.3.0",
+    "@forge/forge": "^0.3.1",
+    "@forge/interview-emoji-reveal": "^0.1.0",
+    "@interview/flash": "file:packages/flash"
+  }
+}

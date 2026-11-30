@@ -1,0 +1,32 @@
+{
+  "name": "@forge/narrative-speech-alignment",
+  "version": "0.2.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.1"
+  },
+  "devDependencies": {
+    "@forge/forge": "workspace:*",
+    "@forge/script": "workspace:*",
+    "@forge/narrative": "workspace:*",
+    "@forge/speech-evidence": "workspace:*"
+  },
+  "dependencies": {
+    "@forge/narrative": "workspace:^0.1.0",
+    "@forge/narrative-temporal": "workspace:^0.1.0",
+    "@forge/speech-evidence": "workspace:^0.1.0",
+    "@forge/temporal": "workspace:^0.1.0"
+  }
+}

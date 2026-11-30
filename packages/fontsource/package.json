@@ -1,0 +1,28 @@
+{
+  "name": "@forge/fontsource",
+  "version": "0.2.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.1",
+    "@forge/studio-companion": "workspace:^0.1.1"
+  },
+  "devDependencies": {
+    "@forge/forge": "workspace:*",
+    "@forge/studio-companion": "workspace:*"
+  },
+  "dependencies": {
+    "@forge/media": "workspace:^0.1.0"
+  }
+}

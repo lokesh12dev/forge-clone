@@ -1,0 +1,24 @@
+{
+  "name": "@forge/compiler",
+  "version": "0.0.0-dev",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@forge/kernel": "workspace:*",
+    "@forge/author": "workspace:*",
+    "@forge/workspace": "workspace:*",
+    "@forge/protocol": "workspace:*",
+    "@forge/run": "workspace:*",
+    "@forge/source": "workspace:*",
+    "@forge/admission": "workspace:*"
+  },
+  "devDependencies": {
+    "@forge/markup": "workspace:*",
+    "@forge/markup": "workspace:*",
+    "@forge/workspace": "workspace:*"
+  }
+}

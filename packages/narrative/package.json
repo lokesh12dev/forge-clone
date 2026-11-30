@@ -1,0 +1,26 @@
+{
+  "name": "@forge/narrative",
+  "version": "0.1.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.1"
+  },
+  "devDependencies": {
+    "@forge/producer": "workspace:*",
+    "@forge/protocol": "workspace:*",
+    "@forge/admission": "workspace:*",
+    "@forge/forge": "workspace:*"
+  }
+}

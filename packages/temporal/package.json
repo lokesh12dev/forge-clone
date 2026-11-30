@@ -1,0 +1,34 @@
+{
+  "name": "@forge/temporal",
+  "version": "0.1.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./markup": "./src/markup/index.ts",
+    "./studio": "./src/studio.ts"
+  },
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "dependencies": {
+    "@forge/timeline": "workspace:^0.1.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.1",
+    "@forge/studio-companion": "workspace:^0.1.1"
+  },
+  "devDependencies": {
+    "@forge/author": "workspace:*",
+    "@forge/markup": "workspace:*",
+    "@forge/producer": "workspace:*",
+    "@forge/protocol": "workspace:*",
+    "@forge/admission": "workspace:*",
+    "@forge/forge": "workspace:*"
+  }
+}

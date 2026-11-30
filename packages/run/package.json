@@ -1,0 +1,16 @@
+{
+  "name": "@forge/run",
+  "version": "0.0.0-dev",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@forge/author": "workspace:*",
+    "@forge/facet": "workspace:*",
+    "@forge/protocol": "workspace:*",
+    "@forge/source": "workspace:*"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "forge-podcast",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "forge": { "project": true }
+}

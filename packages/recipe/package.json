@@ -1,0 +1,23 @@
+{
+  "name": "@forge/recipe",
+  "version": "0.0.0-dev",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "dependencies": {
+    "@forge/source": "workspace:*",
+    "@forge/kernel": "workspace:*",
+    "@forge/author": "workspace:*",
+    "@forge/protocol": "workspace:*"
+  },
+  "devDependencies": {
+    "@forge/compiler": "workspace:*",
+    "@forge/markup": "workspace:*"
+  }
+}

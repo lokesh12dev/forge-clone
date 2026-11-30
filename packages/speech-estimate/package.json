@@ -1,0 +1,22 @@
+{
+  "name": "@forge/speech-estimate",
+  "version": "0.1.1",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./cli": "./src/cli.ts"
+  },
+  "dependencies": {
+    "cmu-pronouncing-dictionary": "3.0.0"
+  },
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.0"
+  },
+  "devDependencies": {
+    "@forge/forge": "workspace:*",
+    "@forge/recipe": "workspace:*",
+    "@forge/text": "workspace:*"
+  }
+}

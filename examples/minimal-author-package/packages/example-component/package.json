@@ -1,0 +1,37 @@
+{
+  "name": "@example/example-component",
+  "version": "0.0.0-dev",
+  "private": true,
+  "type": "module",
+  "files": [
+    "dist",
+    "preview",
+    "README.md"
+  ],
+  "exports": {
+    ".": "./dist/index.js",
+    "./preview": "./preview/preview.svml"
+  },
+  "forge": {
+    "activation": "./dist/activation.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@forge/forge": "workspace:*",
+    "typescript": "5.9.3"
+  },
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.1"
+  },
+  "dependencies": {
+    "@forge/composition": "workspace:^0.1.0",
+    "@forge/timeline": "workspace:^0.1.0",
+    "@forge/spatial": "workspace:^0.1.0",
+    "@forge/temporal": "workspace:^0.1.0",
+    "@forge/media": "workspace:^0.1.0"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "@forge/provider-image-opencv-local",
+  "version": "0.2.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "files": [
+    "dist",
+    "runtime",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.1",
+    "@forge/image-operations": "workspace:^0.2.0",
+    "@forge/runtime-local": "workspace:^0.1.1"
+  },
+  "devDependencies": {
+    "@forge/blob": "workspace:*",
+    "@forge/executor": "workspace:*",
+    "@forge/forge": "workspace:*",
+    "@forge/image-operations": "workspace:*",
+    "@forge/protocol": "workspace:*",
+    "@forge/runtime-local": "workspace:*"
+  }
+}

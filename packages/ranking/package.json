@@ -1,0 +1,44 @@
+{
+  "name": "@forge/ranking",
+  "version": "0.1.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./studio": "./src/studio.ts"
+  },
+  "files": [
+    "dist",
+    "preview",
+    "README.md"
+  ],
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.1",
+    "@forge/studio-companion": "workspace:^0.1.1"
+  },
+  "devDependencies": {
+    "@forge/kernel": "workspace:*",
+    "@forge/forge": "workspace:*",
+    "@forge/studio-companion": "workspace:*",
+    "@forge/markup": "workspace:*",
+    "@forge/media": "workspace:*",
+    "@forge/narrative": "workspace:*",
+    "@forge/recipe": "workspace:*",
+    "@forge/spatial": "workspace:*",
+    "@forge/temporal": "workspace:*",
+    "@forge/text": "workspace:*",
+    "@forge/timeline": "workspace:*",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "@forge/composition": "workspace:^0.1.0",
+    "@forge/media": "workspace:^0.1.0",
+    "@forge/spatial": "workspace:^0.1.0",
+    "@forge/temporal": "workspace:^0.1.0",
+    "@forge/timeline": "workspace:^0.1.0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "@forge/credential-store-env",
+  "version": "0.1.1",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "peerDependencies": {
+    "@forge/runtime-local": "workspace:^0.1.1"
+  },
+  "devDependencies": {
+    "@forge/forge": "workspace:*",
+    "@forge/runtime": "workspace:*",
+    "@forge/runtime-local": "workspace:*"
+  }
+}

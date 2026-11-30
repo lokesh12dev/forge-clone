@@ -1,0 +1,24 @@
+{
+  "name": "@forge/markup",
+  "version": "0.0.0-dev",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./run": "./src/run/index.ts"
+  },
+  "forge": {
+    "activation": "./src/run/activation.ts"
+  },
+  "dependencies": {
+    "@forge/source": "workspace:*",
+    "@forge/author": "workspace:*",
+    "@forge/facet": "workspace:*",
+    "@forge/protocol": "workspace:*",
+    "@forge/run": "workspace:*"
+  },
+  "devDependencies": {
+    "@forge/kernel": "workspace:*"
+  }
+}

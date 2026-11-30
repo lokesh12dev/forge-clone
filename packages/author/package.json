@@ -1,0 +1,21 @@
+{
+  "name": "@forge/author",
+  "version": "0.0.0-dev",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@forge/kernel": "workspace:*",
+    "@forge/facet": "workspace:*",
+    "@forge/protocol": "workspace:*",
+    "@forge/source": "workspace:*"
+  },
+  "devDependencies": {
+    "@forge/composition": "workspace:*",
+    "@forge/narrative-temporal": "workspace:*",
+    "@forge/spatial": "workspace:*"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "@explainer/web-scenes",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "forge": {
+    "activation": "./src/activation.js"
+  },
+  "exports": {
+    ".": "./src/render.js"
+  },
+  "dependencies": {
+    "@explainer/visual-language": "file:../visual-language",
+    "@forge/forge": "workspace:*",
+    "@forge/studio-companion": "workspace:*",
+    "@forge/composition": "workspace:^0.1.0",
+    "@forge/media": "workspace:^0.1.0",
+    "@forge/timeline": "workspace:^0.1.0",
+    "@forge/spatial": "workspace:^0.1.0",
+    "@forge/temporal": "workspace:^0.1.0",
+    "@forge/html-program": "workspace:^0.1.0"
+  }
+}

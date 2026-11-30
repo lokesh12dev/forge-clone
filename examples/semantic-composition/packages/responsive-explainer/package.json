@@ -1,0 +1,33 @@
+{
+  "name": "@example/responsive-explainer",
+  "version": "0.0.0-dev",
+  "private": true,
+  "type": "module",
+  "forge": {
+    "activation": "./dist/activation.js"
+  },
+  "exports": {
+    ".": "./dist/render.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@forge/forge": "workspace:*",
+    "typescript": "5.9.3",
+    "@types/node": "24.10.1"
+  },
+  "dependencies": {
+    "@forge/composition": "workspace:^0.1.0",
+    "@forge/media": "workspace:^0.1.0",
+    "@forge/timeline": "workspace:^0.1.0",
+    "@forge/spatial": "workspace:^0.1.0",
+    "@forge/temporal": "workspace:^0.1.0",
+    "@forge/html-program": "workspace:^0.1.0"
+  }
+}

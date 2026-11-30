@@ -1,0 +1,39 @@
+{
+  "name": "@forge/provider-sume",
+  "version": "0.1.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.1",
+    "@forge/runtime-local": "workspace:^0.1.1"
+  },
+  "devDependencies": {
+    "@forge/endpoint": "workspace:*",
+    "@forge/generation": "workspace:*",
+    "@forge/gpt-image": "workspace:*",
+    "@forge/grok-imagine": "workspace:*",
+    "@forge/forge": "workspace:*",
+    "@forge/minimax-h3": "workspace:*",
+    "@forge/nano-banana": "workspace:*",
+    "@forge/pixverse": "workspace:*",
+    "@forge/protocol": "workspace:*",
+    "@forge/runtime": "workspace:*",
+    "@forge/runtime-local": "workspace:*",
+    "@forge/seedance": "workspace:*",
+    "@forge/seedream": "workspace:*"
+  },
+  "dependencies": {
+    "@forge/generation": "workspace:^0.1.0"
+  }
+}

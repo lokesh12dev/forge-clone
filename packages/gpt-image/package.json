@@ -1,0 +1,42 @@
+{
+  "name": "@forge/gpt-image",
+  "version": "0.2.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "dependencies": {
+    "@forge/generation": "workspace:^0.1.0",
+    "@forge/image-operations": "workspace:^0.2.0"
+  },
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.1"
+  },
+  "devDependencies": {
+    "@forge/blob": "workspace:*",
+    "@forge/kernel": "workspace:*",
+    "@forge/author": "workspace:*",
+    "@forge/generation": "workspace:*",
+    "@forge/forge": "workspace:*",
+    "@forge/markup": "workspace:*",
+    "@forge/media": "workspace:*",
+    "@forge/narrative": "workspace:*",
+    "@forge/protocol": "workspace:*",
+    "@forge/run": "workspace:*",
+    "@forge/seedance": "workspace:*",
+    "@forge/spatial": "workspace:*",
+    "@forge/recipe": "workspace:*",
+    "@forge/temporal": "workspace:*",
+    "@forge/text": "workspace:*",
+    "@forge/timeline": "workspace:*"
+  }
+}

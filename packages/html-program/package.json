@@ -1,0 +1,43 @@
+{
+  "name": "@forge/html-program",
+  "version": "0.1.1",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./playback": "./src/playback.ts"
+  },
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "dependencies": {
+    "@forge/composition": "workspace:^0.1.0",
+    "@forge/media": "workspace:^0.1.0",
+    "@forge/timeline": "workspace:^0.1.0"
+  },
+  "devDependencies": {
+    "@forge/caption": "workspace:*",
+    "@forge/depth-stack": "workspace:*",
+    "@forge/fontsource": "workspace:*",
+    "@forge/visual-track": "workspace:*",
+    "@forge/ranking": "workspace:*",
+    "@forge/script": "workspace:*",
+    "@forge/spatial": "workspace:*",
+    "@forge/recipe": "workspace:*",
+    "@forge/text-fine": "workspace:*",
+    "linkedom": "0.18.13",
+    "@forge/producer": "workspace:*",
+    "@forge/author": "workspace:*",
+    "@forge/protocol": "workspace:*",
+    "@forge/admission": "workspace:*",
+    "@forge/forge": "workspace:*"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.1"
+  }
+}

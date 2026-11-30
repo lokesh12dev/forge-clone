@@ -1,0 +1,8 @@
+{
+  "format": "forge.runtime-local@1",
+  "dataRoot": ".forge/runtimes/local",
+  "endpoints": {
+    "media.local": { "use": "@forge/media-local", "config": { "defaultConcurrency": 2 } },
+    "html.local": { "use": "@forge/provider-html-local", "config": { "workers": 2, "defaultConcurrency": 1 } }
+  }
+}

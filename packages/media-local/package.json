@@ -1,0 +1,41 @@
+{
+  "name": "@forge/media-local",
+  "version": "0.2.1",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./cli": "./src/cli.ts",
+    "./files": "./src/files.ts"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "dependencies": {
+    "@forge/media": "workspace:^0.1.0",
+    "@forge/media-operations": "workspace:^0.2.0",
+    "@forge/speech-evidence": "workspace:^0.1.0",
+    "@forge/timeline": "workspace:^0.1.0",
+    "sharp": "0.35.4"
+  },
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.1",
+    "@forge/runtime-local": "workspace:^0.1.1"
+  },
+  "devDependencies": {
+    "@forge/blob": "workspace:*",
+    "@forge/endpoint": "workspace:*",
+    "@forge/media": "workspace:*",
+    "@forge/protocol": "workspace:*",
+    "@forge/runtime": "workspace:*",
+    "@forge/runtime-local": "workspace:*",
+    "@forge/speech-evidence": "workspace:*",
+    "@forge/forge": "workspace:*",
+    "@forge/executor": "workspace:*"
+  }
+}

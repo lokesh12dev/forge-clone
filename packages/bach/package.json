@@ -1,0 +1,31 @@
+{
+  "name": "@forge/bach",
+  "version": "0.1.1",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.1"
+  },
+  "devDependencies": {
+    "@forge/blob": "workspace:*",
+    "@forge/generation": "workspace:*",
+    "@forge/forge": "workspace:*",
+    "@forge/markup": "workspace:*",
+    "@forge/protocol": "workspace:*",
+    "@forge/text": "workspace:*"
+  },
+  "dependencies": {
+    "@forge/generation": "workspace:^0.1.0"
+  }
+}

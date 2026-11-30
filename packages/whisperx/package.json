@@ -1,0 +1,44 @@
+{
+  "name": "@forge/whisperx",
+  "version": "0.2.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./cli": "./src/cli.ts"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.1"
+  },
+  "dependencies": {
+    "@forge/media": "workspace:^0.1.0",
+    "@forge/media-local": "workspace:^0.2.0",
+    "@forge/narrative": "workspace:^0.1.0",
+    "@forge/narrative-speech-alignment": "workspace:^0.2.0",
+    "@forge/narrative-temporal": "workspace:^0.1.0",
+    "@forge/speech-evidence": "workspace:^0.1.0",
+    "@forge/temporal": "workspace:^0.1.0"
+  },
+  "devDependencies": {
+    "@forge/forge": "workspace:*",
+    "@forge/producer": "workspace:*",
+    "@forge/author": "workspace:*",
+    "@forge/media": "workspace:*",
+    "@forge/narrative": "workspace:*",
+    "@forge/narrative-temporal": "workspace:*",
+    "@forge/protocol": "workspace:*",
+    "@forge/speech-evidence": "workspace:*",
+    "@forge/markup": "workspace:*",
+    "@forge/temporal": "workspace:*",
+    "typescript": "5.9.3",
+    "@forge/timeline": "workspace:*"
+  }
+}

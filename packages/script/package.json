@@ -1,0 +1,41 @@
+{
+  "name": "@forge/script",
+  "version": "0.2.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./studio": "./src/studio.ts"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.1",
+    "@forge/studio-companion": "workspace:^0.1.1"
+  },
+  "devDependencies": {
+    "@forge/forge": "workspace:*",
+    "@forge/studio-companion": "workspace:*",
+    "@forge/caption": "workspace:*",
+    "@forge/kernel": "workspace:*",
+    "@forge/speech-estimate": "workspace:*",
+    "@forge/markup": "workspace:*",
+    "@forge/narrative": "workspace:*",
+    "@forge/narrative-caption": "workspace:*",
+    "@forge/narrative-temporal": "workspace:*",
+    "@forge/protocol": "workspace:*",
+    "@forge/text": "workspace:*"
+  },
+  "dependencies": {
+    "@forge/caption": "workspace:^0.1.0",
+    "@forge/narrative": "workspace:^0.1.0",
+    "@forge/narrative-caption": "workspace:^0.1.0",
+    "@forge/narrative-temporal": "workspace:^0.1.0"
+  }
+}

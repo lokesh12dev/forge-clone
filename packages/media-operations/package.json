@@ -1,0 +1,40 @@
+{
+  "name": "@forge/media-operations",
+  "version": "0.2.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.1"
+  },
+  "devDependencies": {
+    "@forge/blob": "workspace:*",
+    "@forge/producer": "workspace:*",
+    "@forge/composition": "workspace:*",
+    "@forge/author": "workspace:*",
+    "@forge/media": "workspace:*",
+    "@forge/protocol": "workspace:*",
+    "@forge/run": "workspace:*",
+    "@forge/recipe": "workspace:*",
+    "@forge/markup": "workspace:*",
+    "@forge/timeline": "workspace:*",
+    "@forge/temporal": "workspace:*",
+    "@forge/forge": "workspace:*"
+  },
+  "dependencies": {
+    "@forge/composition": "workspace:^0.1.0",
+    "@forge/media": "workspace:^0.1.0",
+    "@forge/temporal": "workspace:^0.1.0",
+    "@forge/timeline": "workspace:^0.1.0"
+  }
+}

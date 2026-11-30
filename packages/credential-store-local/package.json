@@ -1,0 +1,28 @@
+{
+  "name": "@forge/credential-store-local",
+  "version": "0.1.1",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "dist",
+    "runtime",
+    "README.md"
+  ],
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.0",
+    "@forge/runtime-local": "workspace:^0.1.1"
+  },
+  "devDependencies": {
+    "@forge/atomic-file": "workspace:*",
+    "@forge/forge": "workspace:*",
+    "@forge/runtime": "workspace:*",
+    "@forge/runtime-local": "workspace:*"
+  }
+}

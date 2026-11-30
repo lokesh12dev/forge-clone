@@ -1,0 +1,24 @@
+{
+  "format": "forge.runtime-local@1",
+  "dataRoot": ".forge/execution",
+  "endpoints": {
+    "media.local": {
+      "use": "@forge/media-local",
+      "config": {
+        "defaultConcurrency": 2
+      }
+    },
+    "html.local": {
+      "use": "@forge/provider-html-local",
+      "config": {
+        "workers": 8,
+        "defaultConcurrency": 1
+      }
+    }
+  },
+  "bindings": {
+    "@forge/html-program@1#rasterize-visual": "html.local",
+    "@forge/media-operations@1#render-timeline-audio": "media.local",
+    "@forge/media-operations@1#mux-program-media": "media.local"
+  }
+}

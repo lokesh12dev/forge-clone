@@ -1,0 +1,24 @@
+{
+  "name": "@interview/flash",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/activation.ts"
+  },
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "peerDependencies": {
+    "@forge/forge": "^0.3.1"
+  },
+  "devDependencies": {
+    "@forge/forge": "^0.3.1"
+  },
+  "dependencies": {
+    "@forge/composition": "^0.1.0",
+    "@forge/spatial": "^0.1.0",
+    "@forge/temporal": "^0.1.0",
+    "@forge/timeline": "^0.1.0"
+  }
+}

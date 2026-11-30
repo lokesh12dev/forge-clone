@@ -1,0 +1,36 @@
+{
+  "name": "@forge/composition",
+  "version": "0.1.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "dependencies": {
+    "@forge/media": "workspace:^0.1.0",
+    "@forge/timeline": "workspace:^0.1.0"
+  },
+  "devDependencies": {
+    "@forge/blob": "workspace:*",
+    "@forge/kernel": "workspace:*",
+    "@forge/narrative": "workspace:*",
+    "@forge/recipe": "workspace:*",
+    "@forge/spatial": "workspace:*",
+    "@forge/speech-evidence": "workspace:*",
+    "@forge/admission": "workspace:*",
+    "@forge/producer": "workspace:*",
+    "@forge/protocol": "workspace:*",
+    "@forge/forge": "workspace:*"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.1"
+  }
+}

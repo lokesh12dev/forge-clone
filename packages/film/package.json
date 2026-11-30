@@ -1,0 +1,49 @@
+{
+  "name": "@forge/film",
+  "version": "0.2.0",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./studio": "./src/studio.ts"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "forge": {
+    "activation": "./src/activation.ts"
+  },
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.1",
+    "@forge/studio-companion": "workspace:^0.1.1"
+  },
+  "devDependencies": {
+    "@forge/compiler": "workspace:*",
+    "@forge/forge": "workspace:*",
+    "@forge/studio-companion": "workspace:*",
+    "@forge/producer": "workspace:*",
+    "@forge/composition": "workspace:*",
+    "@forge/kernel": "workspace:*",
+    "@forge/executor": "workspace:*",
+    "@forge/author": "workspace:*",
+    "@forge/source": "workspace:*",
+    "@forge/html-program": "workspace:*",
+    "@forge/markup": "workspace:*",
+    "@forge/media": "workspace:*",
+    "@forge/protocol": "workspace:*",
+    "@forge/spatial": "workspace:*",
+    "@forge/recipe": "workspace:*",
+    "@forge/text": "workspace:*",
+    "@forge/text-fine": "workspace:*",
+    "@forge/timeline": "workspace:*",
+    "@forge/admission": "workspace:*"
+  },
+  "dependencies": {
+    "@forge/composition": "workspace:^0.1.0",
+    "@forge/spatial": "workspace:^0.1.0",
+    "@forge/temporal": "workspace:^0.1.0",
+    "@forge/timeline": "workspace:^0.1.0"
+  }
+}

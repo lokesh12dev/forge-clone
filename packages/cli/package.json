@@ -1,0 +1,31 @@
+{
+  "name": "@forge/cli",
+  "version": "0.0.0-dev",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@forge/result": "workspace:*",
+    "@forge/compiler": "workspace:*",
+    "@forge/producer": "workspace:*",
+    "@forge/kernel": "workspace:*",
+    "@forge/executor": "workspace:*",
+    "@forge/author": "workspace:*",
+    "@forge/loader": "workspace:*",
+    "@forge/project": "workspace:*",
+    "@forge/protocol": "workspace:*",
+    "@forge/run": "workspace:*",
+    "@forge/runtime": "workspace:*",
+    "@forge/source": "workspace:*",
+    "@forge/admission": "workspace:*",
+    "@forge/workspace": "workspace:*",
+    "typescript": "5.9.3"
+  },
+  "devDependencies": {
+    "@forge/markup": "workspace:*",
+    "@forge/runtime-local": "workspace:*"
+  }
+}

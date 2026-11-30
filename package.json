@@ -1,0 +1,346 @@
+{
+  "name": "@forge/forge",
+  "version": "0.3.6",
+  "homepage": "https://forgeclone.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lokesh12dev/forge-clone.git"
+  },
+  "description": "Forge video authoring Distribution for AI agents",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "exports": {
+    "./cli": {
+      "forge-source": "./packages/cli/src/public.ts",
+      "types": "./dist/public/cli.d.ts",
+      "import": "./packages/cli/src/public.ts"
+    },
+    "./compiler": {
+      "forge-source": "./packages/compiler/src/index.ts",
+      "types": "./dist/public/compiler.d.ts",
+      "import": "./packages/compiler/src/index.ts"
+    },
+    "./executor": {
+      "forge-source": "./packages/executor/src/index.ts",
+      "types": "./dist/public/executor.d.ts",
+      "import": "./packages/executor/src/index.ts"
+    },
+    "./kernel": {
+      "forge-source": "./packages/kernel/src/index.ts",
+      "types": "./dist/public/kernel.d.ts",
+      "import": "./packages/kernel/src/index.ts"
+    },
+    "./project": {
+      "forge-source": "./packages/project/src/index.ts",
+      "types": "./dist/public/project.d.ts",
+      "import": "./packages/project/src/index.ts"
+    },
+    "./runtime": {
+      "forge-source": "./packages/runtime/src/index.ts",
+      "types": "./dist/public/runtime.d.ts",
+      "import": "./packages/runtime/src/index.ts"
+    },
+    "./source": {
+      "forge-source": "./packages/source/src/index.ts",
+      "types": "./dist/public/source.d.ts",
+      "import": "./packages/source/src/index.ts"
+    },
+    "./source/text": {
+      "forge-source": "./packages/source/src/header.ts",
+      "types": "./dist/public/source-text.d.ts",
+      "import": "./packages/source/src/header.ts"
+    },
+    "./workspace": {
+      "forge-source": "./packages/workspace/src/index.ts",
+      "types": "./dist/public/workspace.d.ts",
+      "import": "./packages/workspace/src/index.ts"
+    },
+    "./workspace/node": {
+      "forge-source": "./packages/workspace/src/node/index.ts",
+      "types": "./dist/public/workspace-node.d.ts",
+      "import": "./packages/workspace/src/node/index.ts"
+    },
+    "./blob": {
+      "forge-source": "./packages/blob/src/index.ts",
+      "types": "./dist/public/blob.d.ts",
+      "import": "./packages/blob/src/index.ts"
+    },
+    "./admission": {
+      "forge-source": "./packages/admission/src/index.ts",
+      "types": "./dist/public/admission.d.ts",
+      "import": "./packages/admission/src/index.ts"
+    },
+    "./producer": {
+      "forge-source": "./packages/producer/src/index.ts",
+      "types": "./dist/public/producer.d.ts",
+      "import": "./packages/producer/src/index.ts"
+    },
+    "./facet": {
+      "forge-source": "./packages/facet/src/index.ts",
+      "types": "./dist/public/facet.d.ts",
+      "import": "./packages/facet/src/index.ts"
+    },
+    "./protocol": {
+      "forge-source": "./packages/protocol/src/index.ts",
+      "types": "./dist/public/protocol.d.ts",
+      "import": "./packages/protocol/src/index.ts"
+    },
+    "./author": {
+      "forge-source": "./packages/author/src/index.ts",
+      "types": "./dist/public/author.d.ts",
+      "import": "./packages/author/src/index.ts"
+    },
+    "./markup": {
+      "forge-source": "./packages/markup/src/index.ts",
+      "types": "./dist/public/markup.d.ts",
+      "import": "./packages/markup/src/index.ts"
+    },
+    "./markup/run": {
+      "forge-source": "./packages/markup/src/run/index.ts",
+      "types": "./dist/public/markup-run.d.ts",
+      "import": "./packages/markup/src/run/index.ts"
+    },
+    "./run": {
+      "forge-source": "./packages/run/src/index.ts",
+      "types": "./dist/public/run.d.ts",
+      "import": "./packages/run/src/index.ts"
+    },
+    "./result": {
+      "forge-source": "./packages/result/src/index.ts",
+      "types": "./dist/public/result.d.ts",
+      "import": "./packages/result/src/index.ts"
+    },
+    "./result/node": {
+      "forge-source": "./packages/result/src/node/index.ts",
+      "types": "./dist/public/result-node.d.ts",
+      "import": "./packages/result/src/node/index.ts"
+    },
+    "./endpoint": {
+      "forge-source": "./packages/endpoint/src/index.ts",
+      "types": "./dist/public/endpoint.d.ts",
+      "import": "./packages/endpoint/src/index.ts"
+    },
+    "./endpoint/http": {
+      "forge-source": "./packages/endpoint/src/http.ts",
+      "types": "./dist/public/endpoint-http.d.ts",
+      "import": "./packages/endpoint/src/http.ts"
+    },
+    "./loader": {
+      "forge-source": "./packages/loader/src/index.ts",
+      "types": "./dist/public/loader.d.ts",
+      "import": "./packages/loader/src/index.ts"
+    },
+    "./loader/node": {
+      "forge-source": "./packages/loader/src/node/public.ts",
+      "types": "./dist/public/loader-node.d.ts",
+      "import": "./packages/loader/src/node/public.ts"
+    },
+    "./loader/node/module-scope": {
+      "forge-source": "./packages/loader/src/node/module-scope.ts",
+      "types": "./dist/public/loader-node-module-scope.d.ts",
+      "import": "./packages/loader/src/node/module-scope.ts"
+    },
+    "./atomic-file": {
+      "forge-source": "./packages/atomic-file/src/index.ts",
+      "types": "./dist/public/atomic-file.d.ts",
+      "import": "./packages/atomic-file/src/index.ts"
+    },
+    "./recipe": {
+      "forge-source": "./packages/recipe/src/index.ts",
+      "types": "./dist/public/recipe.d.ts",
+      "import": "./packages/recipe/src/index.ts"
+    },
+    "./text": {
+      "forge-source": "./packages/text/src/index.ts",
+      "types": "./dist/public/text.d.ts",
+      "import": "./packages/text/src/index.ts"
+    }
+  },
+  "bin": {
+    "forge": "./bin/forge.mjs"
+  },
+  "forge": {
+    "cli": {
+      "use": [
+        "@forge/runtime-local/cli",
+        "@forge/browser-capture/cli",
+        "@forge/yt-dlp/cli",
+        "@forge/media-local/cli",
+        "@forge/speech-estimate/cli",
+        "@forge/whisperx/cli",
+        "@forge/video/cli",
+        "@forge/studio/cli"
+      ]
+    },
+    "packageSources": [
+      "@forge/video"
+    ]
+  },
+  "packageManager": "pnpm@10.33.0",
+  "files": [
+    "bin",
+    "dist/public/**/*.d.ts",
+    "docs/public/forge-logo-dark.svg",
+    "docs/public/forge-logo-light.svg",
+    "examples/minimal-author-package/README.md",
+    "examples/minimal-author-package/packages/*/package.json",
+    "examples/minimal-author-package/packages/*/tsconfig.json",
+    "examples/minimal-author-package/packages/*/README.md",
+    "examples/minimal-author-package/packages/*/src/**/*",
+    "examples/minimal-author-package/packages/*/preview/**/*",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE",
+    "examples/semantic-composition/README.md",
+    "examples/semantic-composition/packages/*/src/**/*",
+    "examples/semantic-composition/packages/*/package.json",
+    "examples/semantic-composition/packages/*/tsconfig.json",
+    "examples/semantic-composition/packages/*/README.md",
+    "examples/semantic-composition/*.svml",
+    "examples/semantic-composition/*.svrun",
+    "examples/semantic-composition/*.svs",
+    "examples/semantic-composition/forge.runtime.json",
+    "examples/provider-package/README.md",
+    "examples/provider-package/packages/*/package.json",
+    "examples/provider-package/packages/*/tsconfig.json",
+    "examples/provider-package/packages/*/src/**/*",
+    "examples/provider-package/forge.runtime.json"
+  ],
+  "scripts": {
+    "pack:independent": "node scripts/pack-independent-package.mjs",
+    "check:seedance-package": "node --import tsx scripts/check-independent-seedance.mjs",
+    "check:hypihub-package": "node --import tsx scripts/check-independent-hypihub.mjs",
+    "check:runtime-packages": "node --import tsx scripts/check-independent-runtime-packages.mjs",
+    "check:ranking-package": "node --import tsx scripts/check-independent-ranking.mjs",
+    "check:visual-track-package": "node --import tsx scripts/check-independent-visual-track.mjs",
+    "check:audio-track-package": "node --import tsx scripts/check-independent-audio-track.mjs",
+    "check:fine-packages": "node --import tsx scripts/check-independent-fine-packages.mjs",
+    "check:author-packages": "node --import tsx scripts/check-independent-author-packages.mjs",
+    "check:component-packages": "node --import tsx scripts/check-independent-components.mjs",
+    "pack:distribution": "node scripts/pack-distribution.mjs",
+    "check:distribution": "node scripts/check-distribution.mjs",
+    "pack:release-candidate": "node scripts/pack-release-candidate.mjs",
+    "check:release-candidate": "node scripts/check-release-candidate.mjs",
+    "publish:release-dependencies": "node scripts/publish-release-candidate.mjs dist/release/release-plan.json --independent-only",
+    "trust:release-dependencies": "npm exec --yes --package=npm@^11.15.0 -- node scripts/configure-release-publishers.mjs dist/release/release-plan.json",
+    "build:public-types": "node scripts/build-public-types.mjs",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "test": "node test/run.mjs",
+    "test:runtime-scale": "node test/run.mjs runtime-scale",
+    "test:whisperx-service": "uv run --project packages/provider-whisperx-local/runtime --frozen python -m unittest discover -s packages/provider-whisperx-local/test/service -p \"test_*.py\"",
+    "test:image-opencv": "node test/run.mjs image-opencv",
+    "forge": "node bin/forge.mjs",
+    "studio": "node bin/forge.mjs studio",
+    "prepack": "npm run build:public-types"
+  },
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "devDependencies": {
+    "@forge/admission": "workspace:*",
+    "@forge/author": "workspace:*",
+    "@forge/bach": "workspace:*",
+    "@forge/blob": "workspace:*",
+    "@forge/browser-capture": "workspace:*",
+    "@forge/result": "workspace:*",
+    "@forge/caption": "workspace:*",
+    "@forge/comment-sticker": "workspace:*",
+    "@forge/composition": "workspace:*",
+    "@forge/credential-store-env": "workspace:*",
+    "@forge/credential-store-local": "workspace:*",
+    "@forge/depth-stack": "workspace:*",
+    "@forge/elevenlabs-speech": "workspace:*",
+    "@forge/speech-estimate": "workspace:*",
+    "@forge/fishaudio-speech": "workspace:*",
+    "@forge/generation": "workspace:*",
+    "@forge/gpt-image": "workspace:*",
+    "@forge/gpt-image-kits": "workspace:*",
+    "@forge/grok-imagine": "workspace:*",
+    "@forge/html-document": "workspace:*",
+    "@forge/html-program": "workspace:*",
+    "@forge/image-operations": "workspace:*",
+    "@forge/interview-emoji-reveal": "workspace:*",
+    "@forge/media": "workspace:*",
+    "@forge/media-operations": "workspace:*",
+    "@forge/mimo-speech": "workspace:*",
+    "@forge/minimax-h3": "workspace:*",
+    "@forge/nano-banana": "workspace:*",
+    "@forge/narrative": "workspace:*",
+    "@forge/narrative-caption": "workspace:*",
+    "@forge/narrative-temporal": "workspace:*",
+    "@forge/noiz-audio": "workspace:*",
+    "@forge/pixverse": "workspace:*",
+    "@forge/project": "workspace:*",
+    "@forge/producer": "workspace:*",
+    "@forge/protocol": "workspace:*",
+    "@forge/markup": "workspace:*",
+    "@forge/run": "workspace:*",
+    "@forge/provider-beatapi": "workspace:*",
+    "@forge/provider-hiapi": "workspace:*",
+    "@forge/provider-html-local": "workspace:*",
+    "@forge/provider-image-opencv-local": "workspace:*",
+    "@forge/media-local": "workspace:*",
+    "@forge/provider-monid": "workspace:*",
+    "@forge/provider-pollo": "workspace:*",
+    "@forge/provider-sume": "workspace:*",
+    "@forge/provider-tokendance": "workspace:*",
+    "@forge/provider-whisperx-local": "workspace:*",
+    "@forge/ranking": "workspace:*",
+    "@forge/region-evidence": "workspace:*",
+    "@forge/html-video": "workspace:*",
+    "@forge/runtime-local": "workspace:*",
+    "@forge/video": "workspace:*",
+    "@forge/studio": "workspace:*",
+    "@forge/seedream": "workspace:*",
+    "@forge/spatial": "workspace:*",
+    "@forge/narrative-speech-alignment": "workspace:*",
+    "@forge/speech-evidence": "workspace:*",
+    "@forge/studio-companion": "workspace:*",
+    "@forge/recipe": "workspace:*",
+    "@forge/temporal": "workspace:*",
+    "@forge/text": "workspace:*",
+    "@forge/timeline": "workspace:*",
+    "@forge/volcengine-matting": "workspace:*",
+    "@forge/wan": "workspace:*",
+    "@forge/yt-dlp": "workspace:*",
+    "@fontsource-variable/inter": "5.3.0",
+    "@fontsource-variable/league-spartan": "5.3.0",
+    "@fontsource-variable/montserrat": "5.3.0",
+    "@fontsource-variable/noto-sans-sc": "5.3.0",
+    "@fontsource/archivo-black": "5.3.0",
+    "linkedom": "0.18.13",
+    "rollup": "4.62.4",
+    "rollup-plugin-dts": "6.2.3",
+    "vitepress": "^1.6.4",
+    "@forge/fontsource": "workspace:*",
+    "@forge/audio-track": "workspace:*",
+    "@forge/caption-fine": "workspace:*",
+    "@forge/film": "workspace:*",
+    "@forge/provider-hypihub": "workspace:*",
+    "@forge/seedance": "workspace:*",
+    "@forge/seedance-kits": "workspace:*",
+    "@forge/script": "workspace:*",
+    "@forge/text-fine": "workspace:*",
+    "@forge/timeline-author": "workspace:*",
+    "@forge/visual-track": "workspace:*"
+  },
+  "dependencies": {
+    "@forge/bach": "workspace:^0.1.1",
+    "@forge/browser-capture": "workspace:^0.2.0",
+    "@forge/speech-estimate": "workspace:^0.1.1",
+    "@forge/media-local": "workspace:^0.2.1",
+    "@forge/runtime-local": "workspace:^0.1.1",
+    "@forge/video": "workspace:^0.2.5",
+    "@forge/studio": "workspace:^0.2.1",
+    "@forge/whisperx": "workspace:^0.2.0",
+    "@forge/yt-dlp": "workspace:^0.2.0",
+    "@types/node": "24.10.1",
+    "koffi": "3.2.1",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3",
+    "cjs-module-lexer": "2.2.1"
+  }
+}

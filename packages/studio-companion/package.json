@@ -1,0 +1,20 @@
+{
+  "name": "@forge/studio-companion",
+  "version": "0.1.2",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "@forge/forge": "workspace:^0.3.0"
+  },
+  "devDependencies": {
+    "@forge/forge": "workspace:*"
+  }
+}
